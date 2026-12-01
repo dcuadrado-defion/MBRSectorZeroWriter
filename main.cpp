@@ -12,10 +12,10 @@ int main()
     HANDLE hDisk = CreateFileW(
         ruta,
         GENERIC_READ | GENERIC_WRITE,
-        0,
+        FILE_SHARE_READ | FILE_SHARE_WRITE,
         nullptr,
-        OPEN_ALWAYS,
-        FILE_ATTRIBUTE_NORMAL,
+        OPEN_EXISTING,
+        0,
         nullptr
     );
 
